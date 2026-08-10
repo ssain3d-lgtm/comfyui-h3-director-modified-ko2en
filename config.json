@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "auto_translate_on_run": true,
+  "timeout": 8,
+  "target_lang": "en",
+  "log_translations": true,
+  "stitch_layout": "auto",
+  "stitch_columns": 0
+}
